@@ -17,41 +17,43 @@ The database model has incurred many changes over the course of our development.
 ### Game UX Flow
 This is one of the first diagrams we created for how we wanted users to interact with our site. We listed features that we would like to see such as players choosing colors, an ai taking over on disconnect, the board turning and twisting so current player is on bottom, restricting one device to one game, and many, many more features that we simply did not build or chose to go in a different direction from.
 
-TODO: Include Image Here
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Game%20UX%20Flow.jpg)
 
 ### Trouble Board
 This was a relatively small but helpful document when developing: it laid out the indices for each position on the board so that the FE devs and BE devs could be on the same page.
 
-TODO: Insert Image Here
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Trouble%20board.png)
 
-### [Architecture Diagram](https://drive.google.com/open?id=1jGPi0o5iQYK5CffHSGPnAVxc9Z2BoQ41)
+### Architecture Diagram
 By the time we started doing the architecture diagram we had a pretty solid idea of what we would be building, and had already started divvying up the specific responsibilities amongst ourselves. This diagram provided the high level flow of how user interactions would propagate to changes in the data model.
 
-TODO: Add image
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Architecture.jpg)
 
 ### UML Diagrams
 #### Front End UML
-Although we had been practicing with React for a bit when setting up this UML initially, we misunderstood how data flowed in React. The [initial version](https://drive.google.com/open?id=16jATgSQ9W9_hKc9NJIASEECAz78uSzxS) had data passing to and from children/parents, and it turned out to be a non-React way of thinking about things. After a few days we landed on our [current version](https://drive.google.com/open?id=1FNzx5VQmGcnb2nOV68tpsacltelW7PHn) (pictured below) which only had data (and two functions) flow down to children.
+Although we had been practicing with React for a bit when setting up this UML initially, we misunderstood how data flowed in React. The [initial version](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Front_End_UML.jpg) had data passing to and from children/parents, and it turned out to be a non-React way of thinking about things. After a few days we landed on our [current version](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Front_End_UML_React_version.jpg) (pictured below) which only had data (and two functions) flow down to children.
 
-TODO: add image
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Front_End_UML_React_version.jpg)
 
-#### [Back End UML](https://drive.google.com/open?id=1HJvWQdaiqXhrfiojpTrEp6PoUFgdxVhH)
+#### Back End UML
 The backend UML was of great help in the beginning when we were dividing up where which responsibilities would lie. Much like the FE UML, we discovered that certain aspects were easier to implement using a different strategy, namely not using subscription methods, and adding more responsibility to the GameRoom class.
+
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Back_End_UML.jpg)
 
 ### Sequence Diagrams
 These diagrams helped track how a message propagated through specific classes in our program.
-#### [Turn Sequence](https://drive.google.com/open?id=1Ceb9E2fNUdTbON0aijJ6mxt7tGBQGG-k)
+#### Turn Sequence
 What happens when you click a piece.
-TODO: add image
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Turn%20Sequence%20UML.jpg)
 
 #### [Dice Roll](https://drive.google.com/open?id=1gRW0b1h4WbTRvZ9vIodU3_Qg8UJWTLgf)
 What happens when you click "Roll Dice".
-TODO: add image
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Dice%20Roll%20Sequence%20UML.jpg)
 
 ### New Contributions and Pipeline
 We created some diagrams of how we expect developers to add make changes to the application.
-#### [GitFlow](https://drive.google.com/open?id=1nn1vDLhD2m1z-H4E__ZU19DbbOODD_s1)
-TODO: add image
+#### GitWorkFlow
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/GitWorkFlow.jpg)
 
-#### [Continuous Integrations](https://drive.google.com/open?id=1E_4VZWRodR436YGUfIKa-2Z4j_3DCAOX)
-TODO: add image
+#### Continuous Integrations
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Continuous%20Integration%20Plan.jpg)
