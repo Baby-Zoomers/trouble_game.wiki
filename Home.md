@@ -1,22 +1,20 @@
 Welcome to the wiki for Trouble, a Baby Zoomers project.
 
-TODO: replace Google Links with Github repo links?
-
 ## Documentation
-Here we have provided the documentation in the order in which it was conceived over the course of the project. In addition to the PNGs, we have linked to the original draw.io files.
+Here we have provided the documentation in the order in which it was conceived over the course of the project. In addition to the images of the diagrams linked in this document, you can find any of the draw.io files in [/trouble_documentation](https://github.com/Baby-Zoomers/trouble_game/tree/main/trouble_documentation)
 
-### [Rubric and Spec Sheet](https://docs.google.com/document/d/1fkUwL0-HMd_FXdTj0xNVJN8GkTFBO07pkPXtFkehURM)
+### [Rubric and Spec Sheet](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Rubric%20and%20Spec%20Sheet%20Final.pdf)
 We started the project with students in mind, who we imagined would receive a similar project to execute over the course of a quarter. You'll notice that "trouble" and "parcheesi" do not appear anywhere in the document. Initially, we imagined a project that allowed students to build any board game that they desired, but nudged them towards a more "simpler" game. We borrowed ideas from our own experiences, especially from Jordan's, and built out a week rubric of how we expected the students to grow their project. This artifact was aimed to meet the needs of the professor-customer who would need such a rubric to guide and evaluate students, and maintain transparency. 
 
-### [Trouble Rules Spec](https://docs.google.com/document/d/1_Wa-FubZws72CbShYGVby2Wy0czcxSGC5JUDxhG69II/edit#heading=h.4izeeknqou4l)
+### [Trouble Rules Spec](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Trouble%20Rules%20Spec.pdf)
 The rules for the board game. The implementation of these rules is entirely in the backend. Of course we didn't invent our own rules, but there are several variations, and we compiled the rules for our game for reference here along with some images.
 
 ### Database Model
-The database model has incurred many changes over the course of our development. [Here](https://drive.google.com/open?id=1kVndZ78Bet_iyMZhF7heJWoPlqOS6nOQ) you can an initial version of our game model, and the final one (pictured below, [link to draw.io file](https://drive.google.com/open?id=1IRhC8LMrn7lEi1gNn8YFy3muy8jyK2L3)). When comparing the two you can see that our ideas of what a "Player" is and how participation in a game is driven have changed quite a bit. Even something that started off so simple, the Piece object, has gained several new fields to help us keep track of where it came from, and where it is.
+The database model has incurred many changes over the course of our development. [Here](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/trouble%20database.pdf) you can an initial version of our game model, and the final one (pictured below, [link to draw.io file](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Data%20Model.jpg)). When comparing the two you can see that our ideas of what a "Player" is and how participation in a game is driven have changed quite a bit. Even something that started off so simple, the Piece object, has gained several new fields to help us keep track of where it came from, and where it is.
 
-TODO: Include Image Here of the new one? Maybe also the old one?
+![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Data%20Model.jpg)
 
-### [Game UX Flow](https://drive.google.com/open?id=1HDShnkAZTdPVecgSDh-745s2k8P_bivA)
+### Game UX Flow
 This is one of the first diagrams we created for how we wanted users to interact with our site. We listed features that we would like to see such as players choosing colors, an ai taking over on disconnect, the board turning and twisting so current player is on bottom, restricting one device to one game, and many, many more features that we simply did not build or chose to go in a different direction from.
 
 TODO: Include Image Here
