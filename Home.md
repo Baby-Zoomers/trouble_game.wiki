@@ -1,10 +1,59 @@
 Welcome to the wiki for Trouble, a Baby Zoomers project.
 
+TODO: replace Google Links with Github repo links?
+
 ## Documentation
 Here we have provided the documentation in the order in which it was conceived over the course of the project. In addition to the PNGs, we have linked to the original draw.io files.
 
 ### [Rubric and Spec Sheet](https://docs.google.com/document/d/1fkUwL0-HMd_FXdTj0xNVJN8GkTFBO07pkPXtFkehURM)
 We started the project with students in mind, who we imagined would receive a similar project to execute over the course of a quarter. You'll notice that "trouble" and "parcheesi" do not appear anywhere in the document. Initially, we imagined a project that allowed students to build any board game that they desired, but nudged them towards a more "simpler" game. We borrowed ideas from our own experiences, especially from Jordan's, and built out a week rubric of how we expected the students to grow their project. This artifact was aimed to meet the needs of the professor-customer who would need such a rubric to guide and evaluate students, and maintain transparency. 
 
+### [Trouble Rules Spec](https://docs.google.com/document/d/1_Wa-FubZws72CbShYGVby2Wy0czcxSGC5JUDxhG69II/edit#heading=h.4izeeknqou4l)
+The rules for the board game. The implementation of these rules is entirely in the backend. Of course we didn't invent our own rules, but there are several variations, and we compiled the rules for our game for reference here along with some images.
+
 ### Database Model
-The database model has stayed surprisingly consistent over the course of our development. 
+The database model has incurred many changes over the course of our development. [Here](https://drive.google.com/open?id=1kVndZ78Bet_iyMZhF7heJWoPlqOS6nOQ) you can an initial version of our game model, and the final one (pictured below, [link to draw.io file](https://drive.google.com/open?id=1IRhC8LMrn7lEi1gNn8YFy3muy8jyK2L3)). When comparing the two you can see that our ideas of what a "Player" is and how participation in a game is driven have changed quite a bit. Even something that started off so simple, the Piece object, has gained several new fields to help us keep track of where it came from, and where it is.
+
+TODO: Include Image Here of the new one? Maybe also the old one?
+
+### [Game UX Flow](https://drive.google.com/open?id=1HDShnkAZTdPVecgSDh-745s2k8P_bivA)
+This is one of the first diagrams we created for how we wanted users to interact with our site. We listed features that we would like to see such as players choosing colors, an ai taking over on disconnect, the board turning and twisting so current player is on bottom, restricting one device to one game, and many, many more features that we simply did not build or chose to go in a different direction from.
+
+TODO: Include Image Here
+
+### Trouble Board
+This was a relatively small but helpful document when developing: it laid out the indices for each position on the board so that the FE devs and BE devs could be on the same page.
+
+TODO: Insert Image Here
+
+### [Architecture Diagram](https://drive.google.com/open?id=1jGPi0o5iQYK5CffHSGPnAVxc9Z2BoQ41)
+By the time we started doing the architecture diagram we had a pretty solid idea of what we would be building, and had already started divvying up the specific responsibilities amongst ourselves. This diagram provided the high level flow of how user interactions would propagate to changes in the data model.
+
+TODO: Add image
+
+### UML Diagrams
+#### Front End UML
+Although we had been practicing with React for a bit when setting up this UML initially, we misunderstood how data flowed in React. The [initial version](https://drive.google.com/open?id=16jATgSQ9W9_hKc9NJIASEECAz78uSzxS) had data passing to and from children/parents, and it turned out to be a non-React way of thinking about things. After a few days we landed on our [current version](https://drive.google.com/open?id=1FNzx5VQmGcnb2nOV68tpsacltelW7PHn) (pictured below) which only had data (and two functions) flow down to children.
+
+TODO: add image
+
+#### [Back End UML](https://drive.google.com/open?id=1HJvWQdaiqXhrfiojpTrEp6PoUFgdxVhH)
+The backend UML was of great help in the beginning when we were dividing up where which responsibilities would lie. Much like the FE UML, we discovered that certain aspects were easier to implement using a different strategy, namely not using subscription methods, and adding more responsibility to the GameRoom class.
+
+### Sequence Diagrams
+These diagrams helped track how a message propagated through specific classes in our program.
+#### [Turn Sequence](https://drive.google.com/open?id=1Ceb9E2fNUdTbON0aijJ6mxt7tGBQGG-k)
+What happens when you click a piece.
+TODO: add image
+
+#### [Dice Roll](https://drive.google.com/open?id=1gRW0b1h4WbTRvZ9vIodU3_Qg8UJWTLgf)
+What happens when you click "Roll Dice".
+TODO: add image
+
+### New Contributions and Pipeline
+We created some diagrams of how we expect developers to add make changes to the application.
+#### [GitFlow](https://drive.google.com/open?id=1nn1vDLhD2m1z-H4E__ZU19DbbOODD_s1)
+TODO: add image
+
+#### [Continuous Integrations](https://drive.google.com/open?id=1E_4VZWRodR436YGUfIKa-2Z4j_3DCAOX)
+TODO: add image
