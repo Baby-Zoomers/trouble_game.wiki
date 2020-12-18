@@ -46,7 +46,7 @@ These diagrams helped track how a message propagated through specific classes in
 What happens when you click a piece.
 ![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Turn%20Sequence%20UML.jpg)
 
-#### [Dice Roll](https://drive.google.com/open?id=1gRW0b1h4WbTRvZ9vIodU3_Qg8UJWTLgf)
+#### Dice Roll
 What happens when you click "Roll Dice".
 ![](https://github.com/Baby-Zoomers/trouble_game/blob/main/trouble_documentation/Image:PDF%20Versions/Dice%20Roll%20Sequence%20UML.jpg)
 
